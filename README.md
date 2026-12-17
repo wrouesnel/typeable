@@ -130,3 +130,7 @@ go run mage.go binary
 `go run mage.go binary` builds into `bin/` and symlinks the binary into the repository root.
 `go run mage.go releaseAll` cross-compiles release archives for every platform into
 `release/`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
