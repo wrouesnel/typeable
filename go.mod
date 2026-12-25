@@ -3,7 +3,7 @@ module github.com/wrouesnel/typeable
 go 1.27.1
 
 require (
-	charm.land/bubbletea/v2 v2.3.0
+	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/alecthomas/kong v1.17.0
 	github.com/integralist/go-findroot v0.0.0-20160518114804-ac90681525dc
